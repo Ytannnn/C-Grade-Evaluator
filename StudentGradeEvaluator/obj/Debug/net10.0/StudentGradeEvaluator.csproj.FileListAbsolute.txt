@@ -1,0 +1,15 @@
+C:\Users\User\Coding Folder\C#\StudentGradeEvaluator\bin\Debug\net10.0\StudentGradeEvaluator.exe
+C:\Users\User\Coding Folder\C#\StudentGradeEvaluator\bin\Debug\net10.0\StudentGradeEvaluator.deps.json
+C:\Users\User\Coding Folder\C#\StudentGradeEvaluator\bin\Debug\net10.0\StudentGradeEvaluator.runtimeconfig.json
+C:\Users\User\Coding Folder\C#\StudentGradeEvaluator\bin\Debug\net10.0\StudentGradeEvaluator.dll
+C:\Users\User\Coding Folder\C#\StudentGradeEvaluator\bin\Debug\net10.0\StudentGradeEvaluator.pdb
+C:\Users\User\Coding Folder\C#\StudentGradeEvaluator\obj\Debug\net10.0\StudentGradeEvaluator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Coding Folder\C#\StudentGradeEvaluator\obj\Debug\net10.0\StudentGradeEvaluator.AssemblyInfoInputs.cache
+C:\Users\User\Coding Folder\C#\StudentGradeEvaluator\obj\Debug\net10.0\StudentGradeEvaluator.AssemblyInfo.cs
+C:\Users\User\Coding Folder\C#\StudentGradeEvaluator\obj\Debug\net10.0\StudentGradeEvaluator.csproj.CoreCompileInputs.cache
+C:\Users\User\Coding Folder\C#\StudentGradeEvaluator\obj\Debug\net10.0\StudentGradeEvaluator.sourcelink.json
+C:\Users\User\Coding Folder\C#\StudentGradeEvaluator\obj\Debug\net10.0\StudentGradeEvaluator.dll
+C:\Users\User\Coding Folder\C#\StudentGradeEvaluator\obj\Debug\net10.0\refint\StudentGradeEvaluator.dll
+C:\Users\User\Coding Folder\C#\StudentGradeEvaluator\obj\Debug\net10.0\StudentGradeEvaluator.pdb
+C:\Users\User\Coding Folder\C#\StudentGradeEvaluator\obj\Debug\net10.0\StudentGradeEvaluator.genruntimeconfig.cache
+C:\Users\User\Coding Folder\C#\StudentGradeEvaluator\obj\Debug\net10.0\ref\StudentGradeEvaluator.dll
